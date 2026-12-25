@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="28dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_back" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/settings"
+                android:textColor="@color/text"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView style="@style/SecTitle" android:text="الإضاءة أثناء عرض الصورة" />
+
+        <TextView
+            android:id="@+id/lblBright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text2"
+            android:textSize="13sp" />
+
+        <SeekBar
+            android:id="@+id/sbBright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="80" />
+
+        <CheckBox
+            android:id="@+id/cbRestore"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="أرجّع إضاءة الشاشة زي ما كانت لما أخرج"
+            android:textColor="@color/text"
+            android:textSize="14sp" />
+
+        <TextView style="@style/SecTitle" android:text="الشكل" />
+
+        <TextView
+            android:id="@+id/lblColumns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text2"
+            android:textSize="13sp" />
+
+        <SeekBar
+            android:id="@+id/sbColumns"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="3" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="10dp"
+            android:text="الترتيب"
+            android:textColor="@color/text"
+            android:textSize="14sp" />
+
+        <Spinner
+            android:id="@+id/spSort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <CheckBox
+            android:id="@+id/cbHidden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="10dp"
+            android:text="إظهار المجلدات المخفية (اللي اسمها يبدأ بنقطة)"
+            android:textColor="@color/text"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cbSub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ضم المجلدات الفرعية"
+            android:textColor="@color/text"
+            android:textSize="14sp" />
+
+        <TextView style="@style/SecTitle" android:text="تحويل الصور لـJPG" />
+
+        <TextView
+            android:id="@+id/lblQuality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text2"
+            android:textSize="13sp" />
+
+        <SeekBar
+            android:id="@+id/sbQuality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="60" />
+
+        <TextView style="@style/SecTitle" android:text="المجلدات" />
+
+        <LinearLayout
+            android:id="@+id/foldersBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/btnAddFolder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="إضافة مجلد"
+            android:textColor="@color/text" />
+
+        <TextView style="@style/SecTitle" android:text="التحديث" />
+
+        <TextView
+            android:id="@+id/ver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text2"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnCheck"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="تحقق من التحديث"
+            android:textColor="@color/text" />
+
+        <Button
+            android:id="@+id/btnInstall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="نزّل وثبّت التحديث"
+            android:textColor="@color/text"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/updStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="6dp"
+            android:textColor="@color/text2"
+            android:textSize="13sp" />
+
+        <TextView style="@style/SecTitle" android:text="عن البرنامج" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text2"
+            android:textSize="13sp"
+            android:lineSpacingExtra="3dp"
+            android:text="معرض — برنامج خفيف لعرض الصور.\nبيفتح JPG وPNG وWebP وGIF وBMP وHEIF وAVIF، من جوه البرنامج أو من أي برنامج تاني.\nبيرفع إضاءة الشاشة وقت العرض ويرجّعها زي ما كانت بالظبط لما تخرج.\nمفيش قفل سري ولا أي حاجة مخفية." />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">معرض</string>
+    <string name="all_images">كل الصور</string>
+    <string name="settings">الإعدادات</string>
+    <string name="convert">تحويل لـJPG</string>
+    <string name="share">مشاركة</string>
+    <string name="back">رجوع</string>
+    <string name="empty">مفيش صور هنا</string>
+    <string name="loading">جاري التحميل…</string>
+</resources>
